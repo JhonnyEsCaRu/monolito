@@ -1,0 +1,67 @@
+{
+  "info": {
+    "name": "Monolito MariaDB - CRUD",
+    "_postman_id": "2b4f2f2f-9d0c-4c0a-8eaa-1234567890ab",
+    "description": "Colecci\u00f3n para probar CRUD de Usuarios y Productos.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Listar Usuarios",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{BASE_URL}}/api/usuarios"
+      }
+    },
+    {
+      "name": "Crear Usuario",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nombre\": \"Alice\",\n  \"correo\": \"alice@example.com\"\n}"
+        },
+        "url": "{{BASE_URL}}/api/usuarios"
+      }
+    },
+    {
+      "name": "Listar Productos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{BASE_URL}}/api/productos"
+      }
+    },
+    {
+      "name": "Crear Producto",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nombre\": \"Mouse\",\n  \"precio\": 45990\n}"
+        },
+        "url": "{{BASE_URL}}/api/productos"
+      }
+    }
+  ],
+  "event": [],
+  "variable": [
+    {
+      "key": "BASE_URL",
+      "value": "http://localhost:8080"
+    }
+  ]
+}
